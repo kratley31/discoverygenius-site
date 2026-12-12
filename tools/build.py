@@ -124,6 +124,11 @@ def app_page(a):
         "Pay once: no subscription, no account",
         "Free updates for every 1.x version",
     ])
+    shot = ""
+    if a.get("screenshot"):
+        w, h = a.get("screenshot_size", [1600, 1000])
+        shot = (f'  <figure class="shot"><img src="/{e(a["slug"])}/img/{e(Path(a["screenshot"]).name)}" '
+                f'alt="{e(a.get("screenshot_alt", ""))}" width="{w}" height="{h}" loading="lazy"></figure>\n')
     where = a.get("license_where", a["name"] + " ▸ Settings")
     where_end = "" if where.endswith("…") else "."
     return head(f'{a["name"]} for Mac — {a["tagline"]}', a["summary"], a["slug"] + "/", a["accent"]) + f"""
@@ -139,7 +144,7 @@ def app_page(a):
     </div>
     <p class="facts">{e(a["requirements"])} · {DATA["activations"]} Macs per license</p>
   </div>
-  <section aria-labelledby="what">
+{shot}  <section aria-labelledby="what">
     <h2 id="what">{e(a["features_heading"])}</h2>
     <div class="features">
 {feats}
