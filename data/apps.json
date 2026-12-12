@@ -1,0 +1,251 @@
+{
+  "activations": 2,
+  "education_discount_percent": 40,
+  "privacy_updated": "December 11, 2026",
+  "apps": [
+    {
+      "slug": "discoverygenius",
+      "name": "Discovery Genius PRO",
+      "generate": false,
+      "live": false,
+      "release_tag": "discoverygenius",
+      "category": "Discovery review for lawyers",
+      "accent": "#C9A227",
+      "price": "$39",
+      "trial_days": 14,
+      "checkout_url": "https://buy.polar.sh/polar_cl_NjsNO3hVGaehozsa0CcmR2kQLnbKvWQolQjXA0aze6O",
+      "download_url": "https://github.com/kratley31/sotto-releases/releases/download/discoverygenius/DiscoveryGenius.dmg",
+      "requirements": "macOS 26 or later · Apple silicon and Intel · AI features need a Mac with Apple Intelligence",
+      "tagline": "Review discovery the way lawyers actually work.",
+      "summary": "Import PDFs, highlight and tag as you read, build issue trees and fact statements cited to the source, privately on your Mac.",
+      "description": [
+        "Discovery Genius PRO is a document-review workspace built by a practicing attorney. Organize each matter’s documents and witnesses, highlight and tag passages with templates made for your kind of case, and draft fact statements pinned to their sources.",
+        "On Macs with Apple Intelligence, on-device AI suggests highlights, finds witnesses, spots issues and builds a chronology; without it, a plain keyword method takes over and the app says which one answered. Your documents never leave your Mac."
+      ],
+      "screenshot": "",
+      "screenshot_alt": "",
+      "features_heading": "Built for discovery review.",
+      "features": [
+        {
+          "title": "Matters, documents, witnesses",
+          "text": "Everything grouped by matter, with a thumbnail sidebar, find-in-document and a notepad for each matter."
+        },
+        {
+          "title": "Tagging templates",
+          "text": "Eight built-in sets, from Discovery Review and Deposition Prep to Employment, Personal Injury, Medical Malpractice, Civil Rights and Criminal, or your own."
+        },
+        {
+          "title": "Issue tree",
+          "text": "Nest tags into the claims and elements of your case, such as Retaliation → Protected Activity, Adverse Action, Causation."
+        },
+        {
+          "title": "Fact statements",
+          "text": "Draft assertions pinned to their sources, with a support check that says whether the source was confirmed or only matched on words."
+        },
+        {
+          "title": "On-device AI, labeled honestly",
+          "text": "Highlight suggestions, witness finding, issue spotting and a chronology from Key Date tags, using Apple Intelligence on your Mac."
+        },
+        {
+          "title": "Reports and backups",
+          "text": "Review reports as PDF or text, including time spent reviewing; a full backup of your work as one file."
+        }
+      ],
+      "privacy": [
+        "Discovery Genius PRO works on your Mac: no account, no analytics, no tracking and no third-party AI services.",
+        "AI features use Apple Intelligence on your Mac; document text is never sent to the developer or anyone else.",
+        "Imported documents and your work stay on your Mac."
+      ],
+      "privacy_connections": [
+        "Update check: when you choose Check for Updates, the app reads a small version file from sottoapps.com."
+      ],
+      "updates": "manual",
+      "license_where": "Discovery Genius PRO ▸ License…"
+    },
+    {
+      "slug": "exhibitstamper",
+      "name": "ExhibitStamper Pro",
+      "generate": true,
+      "live": true,
+      "release_tag": "exhibitstamper",
+      "category": "Exhibits & productions for lawyers",
+      "accent": "#C9A227",
+      "price": "$49",
+      "trial_days": 14,
+      "checkout_url": "https://buy.polar.sh/polar_cl_H0rI00SqXI6rH33ApRO5OpIZq8R0bELQU3I9w35WlcE",
+      "download_url": "https://github.com/kratley31/sotto-releases/releases/download/exhibitstamper/ExhibitStamperPro.dmg",
+      "requirements": "macOS 15 or later · Apple silicon and Intel",
+      "tagline": "Exhibit stickers, Bates numbers and productions, without the copy shop.",
+      "summary": "Stamp exhibit stickers, Bates numbers and confidentiality legends on PDFs, then export exhibit books, productions and indexes.",
+      "description": [
+        "Bring in your PDFs and ExhibitStamper Pro numbers them, puts the exhibit sticker where you want it, and keeps the list in order as exhibits come and go. Productions get Bates numbers and Confidential or Attorneys’ Eyes Only legends on every page, worded to match your protective order.",
+        "When it’s time to file or serve, export a combined exhibit book with bookmarks and an index, a Bates-stamped production with its responsiveness index, or individual stamped files. Your case stays on your Mac."
+      ],
+      "screenshot": "",
+      "screenshot_alt": "",
+      "features_heading": "Built for the way exhibits really get made.",
+      "features": [
+        {
+          "title": "Exhibit stickers",
+          "text": "Exhibit 1 or A, Plaintiff’s or Defendant’s Exhibit, Deposition, PX, DX, Confidential or your own wording, numbered 1, A, a or I."
+        },
+        {
+          "title": "Bates numbering",
+          "text": "Prefixes and zero-padding across a whole production, with Confidential or Attorneys’ Eyes Only legends you can reword per case."
+        },
+        {
+          "title": "Exhibit books and indexes",
+          "text": "One combined PDF with bookmarks and a printable index (also as CSV), or each exhibit on its own."
+        },
+        {
+          "title": "Discovery productions",
+          "text": "Track requests, mark what each document answers, and export the responsiveness index by document or by request, with Bates ranges."
+        },
+        {
+          "title": "Deposition and trial lists",
+          "text": "Log exhibits as they’re marked in a deposition, and export a trial exhibit list as PDF or CSV."
+        },
+        {
+          "title": "Safe by design",
+          "text": "Originals are never changed, deletions go to the Trash, and the case library is backed up hourly and on quit."
+        }
+      ],
+      "privacy": [
+        "ExhibitStamper Pro works on your Mac: your case documents are never uploaded, and the app has no analytics or tracking.",
+        "It runs in macOS’s app sandbox and opens only the files and folders you choose.",
+        "Its case library and backups are stored in the app’s own container on your Mac."
+      ],
+      "privacy_connections": [
+        "Update check: when you choose Check for Updates, the app reads a small version file from sottoapps.com."
+      ],
+      "updates": "manual"
+    },
+    {
+      "slug": "trialnotebook",
+      "name": "Trial Notebook",
+      "generate": false,
+      "live": false,
+      "release_tag": "trialnotebook",
+      "category": "Trial notebook for counsel",
+      "accent": "#3F72C9",
+      "price": "$29",
+      "trial_days": 14,
+      "checkout_url": "https://buy.polar.sh/polar_cl_B9src7jVoOEycvOFkXRiY360g0KuqaW4Elxy73nPSQ2",
+      "download_url": "https://github.com/kratley31/sotto-releases/releases/download/trialnotebook/TrialNotebook.dmg",
+      "requirements": "macOS 26 or later · Apple silicon and Intel",
+      "tagline": "Everything for counsel table, one keystroke away.",
+      "summary": "Witnesses, outlines, exhibits, authorities and a running note log for trial, with optional on-device transcription that never keeps audio.",
+      "description": [
+        "Trial Notebook keeps the case in one keyboard-first workspace: examination outlines you cover line by line, exhibits and their status, witnesses, authorities, reference cards and a running note log you flag as you go.",
+        "Switch on live transcription and testimony appears as text, recognised on your Mac. Audio is never recorded or stored, only finalized text, and every export says so."
+      ],
+      "screenshot": "",
+      "screenshot_alt": "",
+      "features_heading": "Built for the courtroom, not the office.",
+      "features": [
+        {
+          "title": "Keyboard first",
+          "text": "Notes, flags, exhibits, outline lines and segments each have a shortcut, plus Quick Open for everything else."
+        },
+        {
+          "title": "Outlines that keep up",
+          "text": "Cover outline lines as you go, step between segments and examination phases, and put the last one back."
+        },
+        {
+          "title": "Exhibits",
+          "text": "Advance each exhibit’s status, link it to a note, mark it up, and export flattened marked-up copies."
+        },
+        {
+          "title": "Flags and review",
+          "text": "Flag follow-ups, contradictions, objections, closing points and things to preserve; review them alongside the objection log and a proof chart of claims and elements."
+        },
+        {
+          "title": "Text-only transcription",
+          "text": "On-device live transcription of testimony; audio is converted to text and discarded, never written to disk."
+        },
+        {
+          "title": "Witnesses, jury, backups",
+          "text": "Witness board, run of show, jury and strike chart, motion templates, automatic snapshots every ten minutes, and Markdown export."
+        }
+      ],
+      "privacy": [
+        "Trial Notebook works on your Mac with no account, no analytics and no tracking; the notebook is stored locally.",
+        "Transcription runs on-device. Microphone audio is converted to text and discarded; no audio file is ever written.",
+        "Backups are files you export and keep."
+      ],
+      "privacy_connections": [
+        "Update check: when you choose Check for Updates, the app reads a small version file from sottoapps.com.",
+        "On-device speech: the first time you transcribe, macOS may download its speech model from Apple. Your audio is not sent."
+      ],
+      "updates": "manual",
+      "license_where": "Trial Notebook ▸ License…"
+    },
+    {
+      "slug": "notesync",
+      "name": "NoteSync",
+      "generate": true,
+      "live": true,
+      "release_tag": "notesync",
+      "category": "Video review with time-coded notes",
+      "accent": "#4C9BFF",
+      "price": "$29",
+      "trial_days": 14,
+      "checkout_url": "https://buy.polar.sh/polar_cl_h31ojLyU7gwXXPzWl6w4iIUcKt1VMXTmDPz6b1KSjNQ",
+      "download_url": "https://github.com/kratley31/sotto-releases/releases/download/notesync/NoteSync.dmg",
+      "requirements": "macOS 14 or later · Apple silicon and Intel · on-device transcription needs macOS 26",
+      "tagline": "Every note, pinned to the moment that prompted it.",
+      "summary": "Review video with time-coded notes: depositions, bodycam, dashcam, interviews. Click a note to jump to its moment, then export a clean report.",
+      "description": [
+        "Open a video and start typing. NoteSync pins each note to the moment in the video that prompted it, pausing while you write if you like, so you never lose your place or the timestamp.",
+        "Tag and filter notes, cut clips, import or generate a transcript on your Mac, then export a clean PDF or CSV report for the file, or a trial-prep package with every clip. Your video and notes never leave your Mac."
+      ],
+      "screenshot": "",
+      "screenshot_alt": "",
+      "features_heading": "Built for reviewing evidence.",
+      "features": [
+        {
+          "title": "Time-coded notes",
+          "text": "Four timing modes: pause while you type, keep playing, drop a marker first, or key a note to a few seconds back."
+        },
+        {
+          "title": "Click to jump",
+          "text": "Every note seeks the video to its moment, and the nearest note lights up as the video plays."
+        },
+        {
+          "title": "Tags, issues and filters",
+          "text": "Attorney-focused tags out of the box, custom tags, stars and follow-ups, with search and sort."
+        },
+        {
+          "title": "Clips and stills",
+          "text": "Mark a segment and export it as its own file, or capture a still frame at the playhead."
+        },
+        {
+          "title": "Transcripts and captions",
+          "text": "Import SRT or WebVTT, or transcribe and identify speakers on-device; show captions or burn them into an export."
+        },
+        {
+          "title": "Reports that hold up",
+          "text": "Paginated PDF and CSV reports of all notes or a filtered set, plus Markdown, JSON and RTF."
+        },
+        {
+          "title": "Never lose work",
+          "text": "Atomic saves with a backup copy, autosave, and crash recovery for unsaved projects."
+        },
+        {
+          "title": "Keyboard first",
+          "text": "J, K and L, frame steps, speed presets and single-key shortcuts that stay out of the way while you type."
+        }
+      ],
+      "privacy": [
+        "NoteSync works on your Mac: your videos, notes and transcripts are never uploaded, and the app has no analytics or tracking.",
+        "Transcription and speaker identification run on-device; the audio never leaves your Mac.",
+        "It runs in macOS’s app sandbox and opens only the files you choose."
+      ],
+      "privacy_connections": [
+        "Update check: when you choose Check for Updates, the app reads a small version file from sottoapps.com.",
+        "On-device speech: the first time you transcribe, macOS may download its speech model from Apple. Your audio is not sent."
+      ],
+      "updates": "manual"
+    }
+  ]
+}

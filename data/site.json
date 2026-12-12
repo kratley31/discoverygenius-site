@@ -1,0 +1,16 @@
+{
+  "brand": "Discovery Genius",
+  "domain": "discoverygenius.com",
+  "tagline": "Software for litigators, built by a practicing attorney.",
+  "intro": "Private Mac apps for the work that fills a litigator’s week: reviewing discovery, preparing exhibits, reviewing video evidence and running a trial. Your case files stay on your Mac.",
+  "apps": ["discoverygenius", "exhibitstamper", "trialnotebook", "notesync"],
+  "bundle": {
+    "name": "Every Discovery Genius app",
+    "price": "$99",
+    "checkout_url": "https://buy.polar.sh/polar_cl_NeIPbairw6nMH54PnZUzLp7mAMurYjVt3MTd21hnzMm",
+    "text": "One purchase licenses all four apps on two Macs each, plus every app we add later. It is the Sotto Apps All-Access license, so it also covers the Sotto Apps general-purpose Mac apps."
+  },
+  "maker": "Discovery Genius apps are made by Sotto Apps.",
+  "support_url": "https://sottoapps.com/support/",
+  "contact": "info@sottoapps.com"
+}
